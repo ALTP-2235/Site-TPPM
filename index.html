@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPPM Travaux Publics – Terrassement et VRD à Pont-Melvez (22)</title>
+<meta name="description" content="TPPM, Travaux Publics Pont-Melveziens : entreprise de terrassement, VRD, réseaux, assainissement et défrichage à Pont-Melvez, entre Guingamp et Callac (Côtes-d'Armor).">
+<link rel="canonical" href="https://tppm.fr/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TPPM Travaux Publics – Terrassement et VRD à Pont-Melvez (22)">
+<meta property="og:description" content="Entreprise de travaux publics dans les Côtes-d'Armor : terrassement, réseaux, assainissement, défrichage, accès et cours.">
+<meta property="og:image" content="photos/maison-fouilles-vue-ensemble.jpg">
+<meta property="og:locale" content="fr_FR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "TPPM – Travaux Publics Pont-Melveziens",
+  "legalName": "Travaux Publics Pont-Melveziens",
+  "alternateName": "TPPM",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "La Commanderie",
+    "postalCode": "22390",
+    "addressLocality": "Pont-Melvez",
+    "addressRegion": "Bretagne",
+    "addressCountry": "FR"
+  },
+  "description": "Entreprise de travaux publics à Pont-Melvez : terrassement, VRD, réseaux, assainissement non collectif, défrichage et nettoyage de terrain, démolition.",
+  "areaServed": ["Pont-Melvez", "Bourbriac", "Callac", "Guingamp", "Belle-Isle-en-Terre", "Côtes-d'Armor", "Bretagne"],
+  "knowsAbout": ["Travaux publics", "Terrassement", "Terrassement de maison", "VRD", "Réseaux eaux usées et eaux pluviales", "Raccordement tout-à-l'égout", "Assainissement non collectif", "Micro-station", "Drainage", "Défrichage", "Nettoyage de terrain", "Empierrement", "Chemin d'accès", "Aménagement de cour", "Démolition", "Enrobé", "Pavage", "Bordures", "Ardoise", "Création de massifs", "Semis", "Clôtures", "Pose de portail", "Gravier de couleur", "Moquette de pierre"],
+  "telephone": "+33683949577",
+  "email": "tppm22@outlook.fr",
+  "sameAs": ["https://www.facebook.com/people/Travaux-Publics-Pont-Melveziens/100086822614761/"],
+  "foundingDate": "2022-09-26",
+  "founder": "Ronan Pierre",
+  "logo": "logo-tppm-transparent.png",
+  "identifier": "91963805600011",
+  "vatID": "FR22919638056"
+}
+</script>
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+/* TPPM : gabarit ALTP, aux couleurs du logo TPPM (noir #1d1d1b, rouge corail #f45a48, blanc).
+   En-tête noir pour que le logo s'y fonde, doubles bandes corail du logo en haut et en pied de page. */
+:root{
+  --marine:#1d1d1b;
+  --marine-2:#141413;
+  --fond:#f4f2f0;
+  --gris:#e2dedb;
+  --accent:#f45a48;
+  --accent-fonce:#c23a2a;
+  --texte:#1d1d1b;
+  --texte-doux:#55524f;
+}
+/* Police calée sur le logo : Archivo en graisse 900, largeur normale, minuscules (comme « Travaux Publics Pont-Melveziens »). */
+*{font-stretch:100%!important}
+h1,h2,h3{font-weight:900;letter-spacing:-.01em}
+h1,h2,h3,.leg-titre,.metiers .nom,.equipe b,.atouts-accueil b,.formules b,.prestations b,.real-texte h3,.chefs .metier,.btn,.lien-suite,.coord b,.real-cat,.leg-cat,footer h3{text-transform:none}
+.btn,.lien-suite{font-weight:900;letter-spacing:.01em;font-size:.98rem}
+.metiers .nom,.atouts-accueil b,.real-texte h3{font-weight:900;font-size:1.08rem;letter-spacing:0}
+.real-texte h3{font-size:1.35rem}
+.coord b,.real-cat,.leg-cat,footer h3{letter-spacing:.02em;font-weight:800}
+.coord b{font-size:.9rem}
+.real-cat,.leg-cat{font-size:.85rem}
+.leg-titre{font-weight:900}
+.logo-nom{font-weight:900;font-size:1.05rem}
+.real-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:18px;margin-top:18px;scroll-margin-top:100px}
+.real-g .real dl,.real-g dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.92rem;border-top:1px solid var(--gris);padding-top:14px}
+.real-g dt{color:var(--texte-doux)}.real-g dd{font-weight:600;color:var(--marine)}
+.galerie{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.galerie figure{margin:0;overflow:hidden;background:var(--marine)}
+.galerie img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.galerie figure:hover img{transform:scale(1.03)}
+
+#terrassement{scroll-margin-top:100px}
+@media (max-width:860px){.real-g{grid-template-columns:1fr}#real-deblai .galerie{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.galerie,#real-deblai .galerie{grid-template-columns:1fr}}
+.trois-col .galerie{grid-template-columns:repeat(3,minmax(0,1fr))}
+.engins.deux{grid-template-columns:repeat(2,minmax(0,1fr))}
+.location.inverse{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+#amenagement{scroll-margin-top:100px}
+@media (max-width:860px){.location.inverse{grid-template-columns:1fr}.location.inverse .location-photo{order:-1}.trois-col .galerie{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.trois-col .galerie,.engins.deux{grid-template-columns:1fr}}
+.filtres-intro{color:var(--texte-doux);margin:-6px 0 16px;max-width:62ch}
+.filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filtre{font:700 .95rem var(--body);min-height:44px;padding:10px 16px;border:2px solid var(--marine);background:var(--blanc);color:var(--marine);cursor:pointer;transition:background .15s,color .15s}
+.filtre:hover{border-color:var(--accent);color:var(--accent-fonce)}
+.filtre.actif{background:var(--marine);color:var(--blanc);border-color:var(--marine);box-shadow:inset 0 -4px 0 var(--accent)}
+.filtres{position:sticky;top:var(--haut-entete,110px);z-index:6;background:var(--fond);padding:10px 0;margin-bottom:12px}
+.real-g{scroll-margin-top:calc(var(--haut-entete,110px) + 80px)}
+.real-g[hidden]{display:none}
+.real-g.apparait{animation:apparait .35s ease}
+@keyframes apparait{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.real-g.apparait{animation:none}}
+@media (max-width:620px){.filtres{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-left:-14px;margin-right:-14px;padding-left:14px;padding-right:14px}.filtre{flex:none}}
+@media (max-width:980px){.nav.ouvert{max-height:calc(100vh - 14px);max-height:calc(100dvh - 14px);overflow-y:auto;overscroll-behavior:contain;align-content:flex-start}}
+.burger{background:var(--accent);color:#141413;font-weight:700}
+.nav.ouvert .sous a{color:#e6e3e0}
+.mob{display:none}
+/* Même barre de menu sur téléphone que sur ordinateur */
+@media (max-width:980px){
+  .burger{display:none!important}
+  header .nav,header .nav.ouvert{gap:8px;flex-wrap:nowrap;justify-content:space-between;max-height:none;overflow:visible}
+  .menu,.nav.ouvert .menu{display:flex!important;flex-direction:row;flex-wrap:nowrap;align-items:center;flex:1;min-width:0;width:auto;padding:0;justify-content:center;overflow-x:auto;scrollbar-width:none}
+  .menu::-webkit-scrollbar{display:none}
+  .menu > li{position:static;flex:none}
+  header .menu > li > a,header .menu > li > button{padding:16px 10px;font-size:.95rem;white-space:nowrap}
+  .sous,.nav.ouvert .sous{position:absolute;top:100%;left:0;right:0;min-width:0;padding:6px 0;background:#0f0f0e;border-top:3px solid var(--accent);box-shadow:0 14px 28px rgba(0,0,0,.35)}
+  .menu > li:hover .sous,.menu > li:focus-within .sous,.nav.ouvert .sous{display:none}
+  .menu > li.ouvert .sous{display:block}
+  .sous a{padding:13px 22px;color:#eceae7}
+}
+@media (max-width:620px){
+  .nav-tel,.logo.mini{display:none!important}
+  header .nav{padding:0 4px;gap:0}
+  .menu{justify-content:flex-start}
+  header .menu{justify-content:space-between;gap:0}
+  header .menu > li > a,header .menu > li > button{padding:15px 6px;font-size:.92rem}
+  .desk{display:none}.mob{display:inline}
+  .menu > li > button::after{margin-left:4px}
+}
+@media (min-width:981px){.menu > li.ouvert .sous{display:block}}
+.logo img{width:auto;max-width:100%}
+/* Retouches responsive */
+.legal-bloc{padding:22px 24px}
+.dot{position:relative}
+.dot::before{content:"";position:absolute;left:-4px;right:-4px;top:-18px;bottom:-18px}
+.carte-lien{display:inline-block;padding:6px 0}
+@media (max-width:480px){.galerie,.trois-col .galerie,#real-deblai .galerie{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.real-texte{padding:22px 18px}}
+/* Visionneuse photo */
+.galerie img,.location-photo img{cursor:zoom-in}
+.galerie figure:focus-visible,.location-photo:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.visio{position:fixed;inset:0;z-index:1000;background:rgba(10,10,9,.94);display:grid;grid-template-rows:1fr auto;place-items:center;padding:56px 64px 16px}
+.visio[hidden]{display:none}
+.visio img{max-width:100%;max-height:calc(100vh - 140px);object-fit:contain;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.visio p{color:#eceae7;font-size:1rem;margin-top:12px;text-align:center;max-width:70ch}
+.visio p span{color:var(--accent);font-weight:700;margin-left:8px}
+.visio button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;width:52px;height:52px;font-size:2rem;line-height:1;cursor:pointer;display:grid;place-items:center}
+.visio button:hover{background:var(--accent)}
+.v-fermer{top:12px;right:12px}
+.v-prec{left:8px;top:50%;transform:translateY(-50%)}
+.v-suiv{right:8px;top:50%;transform:translateY(-50%)}
+@media (max-width:620px){.visio{padding:64px 10px 80px}.visio p{font-size:.92rem}.v-prec,.v-suiv{top:auto;bottom:12px;transform:none}.visio img{max-height:calc(100vh - 190px)}}
+.galerie figure:first-child:nth-last-child(2n+1){grid-column:1/-1}
+.galerie figure:first-child:nth-last-child(2n+1) img{aspect-ratio:16/9}
+.galerie.portrait{grid-template-columns:repeat(3,minmax(0,1fr))}
+.galerie.portrait figure:first-child{grid-column:auto!important}
+.galerie.portrait img,.galerie.portrait figure:first-child img{aspect-ratio:3/4!important}
+.galerie.portrait:has(figure:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+/* La page glisse par-dessus le grand logo */
+.banniere{position:sticky;top:0;z-index:0}
+.ariane,.diapo,main,footer{position:relative;z-index:1}
+main{background:var(--blanc)}
+.ariane{box-shadow:0 -10px 24px rgba(0,0,0,.35)}
+/* Bandeau : grand logo, puis barre de menu noire collante */
+.banniere{background:#1c1c1b;text-align:center}
+.banniere .bandes.bas{transform:scaleY(-1)}
+.banniere-logo{display:block;max-width:1100px;margin:0 auto;padding:8px 16px}
+.banniere-logo img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;margin:0 auto}
+header{background:#0f0f0e;border-bottom:3px solid var(--accent)}
+.nav{min-height:64px;justify-content:center;gap:28px}
+.menu{gap:4px}
+.menu > li > a,.menu > li > button{font-weight:700;font-size:1.02rem;padding:18px 16px;color:var(--blanc);letter-spacing:.01em}
+.menu > li:hover > a,.menu > li:hover > button,.menu .actif > button{color:var(--accent)}
+.menu .actif > button{box-shadow:none}
+.sous{background:#0f0f0e;border-top:3px solid var(--accent)}
+.sous a{color:#eceae7}
+.sous a:hover{background:#262624;color:var(--accent)}
+.logo.mini{position:absolute;left:24px;top:50%;transform:translateY(-50%)}
+.logo.mini img{height:46px}
+.nav{position:relative}
+.nav-tel{position:absolute;right:24px;padding:10px 18px}
+@media (max-width:980px){.nav{justify-content:space-between;min-height:58px}.nav-tel{position:static}.logo.mini{display:flex;position:static;transform:none}.logo.mini img{height:40px}.banniere-logo img{max-height:220px}.nav.ouvert .sous{background:transparent}}
+@media (max-width:620px){.banniere-logo{padding:4px 8px}.banniere .bandes{height:10px;background:linear-gradient(var(--accent) 0 4px,var(--marine) 4px 6px,var(--accent) 6px 10px)}}
+.bandes{height:14px;background:linear-gradient(var(--accent) 0 5px,var(--marine) 5px 9px,var(--accent) 9px 14px)}
+.logo-nom{display:grid;line-height:1.15;font-family:var(--display);font-stretch:112%;font-weight:800;font-size:.95rem;color:var(--blanc)}
+.logo-nom i{font-style:normal;color:var(--accent)}
+.nav.ouvert .sous{background:transparent}
+.ariane{background:var(--fond)}
+.photo{background:linear-gradient(135deg,#3a3937,#1d1d1b)}
+.slide .photo{position:absolute;inset:0}
+.slide::after{background:linear-gradient(to top,rgba(20,20,19,.85) 0%,rgba(20,20,19,.2) 45%,rgba(20,20,19,0) 70%)}
+.slide .etiq{position:absolute;top:24px;right:24px;z-index:2}
+.real-photo.photo{min-height:300px}
+.equipe{grid-template-columns:1fr}
+.equipe li{border-left-color:var(--accent)}
+.signature{font-family:"Dancing Script",cursive;font-size:1.6rem;color:var(--marine);text-transform:none;letter-spacing:0;font-weight:600}
+footer{background:var(--marine);color:#cfcbc7;padding-top:0}
+footer .logo img{height:96px}
+.legal-bloc{color:#a19c97}
+.legal-bloc b{color:#cfcbc7}
+.atouts-accueil{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+.atouts-accueil li{background:var(--fond);border-top:4px solid var(--accent);padding:20px;display:grid;gap:6px;align-content:start}
+.atouts-accueil b{font-family:var(--display);font-stretch:125%;font-weight:800;text-transform:uppercase;color:var(--marine);font-size:.95rem;letter-spacing:.03em}
+.atouts-accueil span{font-size:.95rem;color:var(--texte-doux)}
+@media (max-width:1100px){.logo-nom{display:none}}
+@media (max-width:860px){.atouts-accueil{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#pied">Aller au pied de page</a>
+
+<div class="banniere" id="banniere">
+  <div class="bandes" aria-hidden="true"></div>
+  <a class="banniere-logo" href="#haut"><img src="logo-banniere.jpg" alt="TPPM, Travaux Publics Pont-Melveziens, Ronan Pierre" width="1280" height="614"></a>
+  <div class="bandes bas" aria-hidden="true"></div>
+</div>
+<header>
+  <div class="wrap nav" id="nav">
+    <a class="logo mini" href="#haut" aria-label="TPPM, retour en haut"><img src="logo-tppm-transparent.png" alt="" width="400" height="282"></a>
+    <ul class="menu">
+      <li class="actif"><button type="button" aria-haspopup="true"><span class="desk">L'entreprise</span><span class="mob">Entreprise</span></button>
+        <ul class="sous">
+          <li><a href="#contenu">Présentation</a></li>
+          <li><a href="#valeurs">Nos engagements</a></li>
+        </ul>
+      </li>
+      <li><button type="button" aria-haspopup="true"><span class="desk">Nos métiers</span><span class="mob">Métiers</span></button>
+        <ul class="sous">
+          <li><a href="#realisations" data-voir="terrassement">Terrassement</a></li>
+          <li><a href="#realisations" data-voir="drainage">Réseaux, VRD et drainage</a></li>
+          <li><a href="#metiers">Assainissement non collectif</a></li>
+          <li><a href="#realisations" data-voir="defrichage">Défrichage et nettoyage de terrain</a></li>
+          <li><a href="#realisations" data-voir="amenagement">Aménagement extérieur et paysager</a></li>
+          <li><a href="#metiers">Démolition</a></li>
+        </ul>
+      </li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="burger" type="button" id="burger" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<div class="ariane" id="haut">
+  <div class="wrap"><a href="#haut">Accueil</a> / Présentation</div>
+</div>
+
+<div class="diapo" id="diapo" aria-roledescription="carrousel" aria-label="Photos de nos chantiers">
+  <a class="slide actif" href="#real-maisons" aria-label="Terrassement de maison avec fouilles : voir la réalisation">
+    <img src="photos/maison-fouilles-vue-ensemble.jpg" alt="Plateforme et fouilles d'une maison, avec le fourgon TPPM sur le chantier">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Terrassement de maison avec fouilles</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-enrobe" aria-label="Enrobé et triskell en pavés : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/enrobe-triskell.jpg" alt="Cour en enrobé avec un triskell breton dessiné en pavés" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Enrobé et triskell en pavés</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-propriete" aria-label="Aménagement extérieur vu du ciel : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/propriete-vue-drone.jpg" alt="Vue aérienne d'une propriété : enrobé, liserés en pavés, allées et massifs" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Aménagement extérieur vu du ciel</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-agricole" aria-label="Plateforme pour bâtiment agricole : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/agricole-plateforme-empierree.jpg" alt="Plateforme empierrée dans une exploitation agricole" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Plateforme pour bâtiment agricole</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-enrobe" aria-label="Enrobé et hermine bretonne : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/enrobe-hermine.jpg" alt="Cour en enrobé avec une hermine bretonne au centre, bordée de bordures en ardoise" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Enrobé et hermine bretonne</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-propriete" aria-label="Allée en ardoise et pavés : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/propriete-allee-ardoise.jpg" alt="Allée en dalles d’ardoise sur gravier, bordée de pavés, entre deux surfaces en enrobé" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Allée en ardoise et pavés</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-acces" aria-label="Cour et accès empierrés : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/acces-cour-empierree.jpg" alt="Cour empierrée entre deux bâtiments en pierre" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Cour et accès empierrés</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-maisons" aria-label="Terrassement de maison avec fouilles : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/maison-fouilles-hitachi.jpg" alt="Pelle Hitachi sur un terrassement de maison avec fouilles" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Terrassement de maison avec fouilles</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <a class="slide" href="#real-laser" aria-label="Nivellement au laser : voir la réalisation" aria-hidden="true" tabindex="-1">
+    <img src="photos/nivellement-laser-bobcat.jpg" alt="Chargeuse Bobcat équipée d’une niveleuse guidée par laser" loading="lazy">
+    <span class="legende"><span class="leg-cat">Nos réalisations</span><span class="leg-titre">Nivellement guidé au laser</span><span class="leg-lien">Voir le chantier →</span></span>
+  </a>
+  <button type="button" class="fleche prec" aria-label="Photo précédente">‹</button>
+  <button type="button" class="fleche suiv" aria-label="Photo suivante">›</button>
+  <div class="dots"><button type="button" class="dot actif" aria-label="Photo 1"></button><button type="button" class="dot" aria-label="Photo 2"></button><button type="button" class="dot" aria-label="Photo 3"></button><button type="button" class="dot" aria-label="Photo 4"></button><button type="button" class="dot" aria-label="Photo 5"></button><button type="button" class="dot" aria-label="Photo 6"></button><button type="button" class="dot" aria-label="Photo 7"></button><button type="button" class="dot" aria-label="Photo 8"></button><button type="button" class="dot" aria-label="Photo 9"></button></div>
+</div>
+
+<main id="contenu">
+<section>
+  <div class="wrap etroit texte">
+    <h1>Entreprise de travaux publics à Pont-Melvez</h1>
+    <p class="chapo">TPPM, Travaux Publics Pont-Melveziens : une entreprise de terrassement et de VRD installée à Pont-Melvez, entre Guingamp et Callac, dans les Côtes-d'Armor.</p>
+    <p>Créée en 2022 par Ronan Pierre, TPPM est une SARL qui réalise vos travaux de terrassement, de réseaux et d'assainissement, de défrichage et d'aménagement de vos accès pour les particuliers, les agriculteurs, les entreprises et les collectivités. Terrassement de maison, raccordement au tout-à-l'égout, micro-station, chemin empierré ou nettoyage d'un terrain en friche : nous intervenons du premier coup de pelle à la remise en état.</p>
+    <p>Depuis La Commanderie à Pont-Melvez, nous intervenons dans tout le centre Bretagne : Bourbriac, Callac, Belle-Isle-en-Terre, Guingamp et les communes alentour.</p>
+    <p>Votre interlocuteur :</p>
+    <ul class="equipe">
+      <li><b class="signature">Ronan Pierre</b><span>Gérant : il vous reçoit, étudie votre projet, établit le devis et suit votre chantier.</span></li>
+    </ul>
+    <div class="zone">
+      <svg width="20" height="24" viewBox="0 0 20 24" aria-hidden="true"><path d="M10 0C4.5 0 0 4.4 0 9.8 0 17 10 24 10 24s10-7 10-14.2C20 4.4 15.5 0 10 0zm0 13.5a3.7 3.7 0 1 1 0-7.4 3.7 3.7 0 0 1 0 7.4z" fill="#f45a48"/></svg>
+      <div class="zone-texte">
+        <b>Notre zone d'intervention autour de Pont-Melvez :</b>
+        <ul class="secteurs">
+          <li><b>Autour de Pont-Melvez :</b> Plougonver, Gurunhuel, Bulat-Pestivien, Maël-Pestivien</li>
+          <li><b>Pays de Bourbriac :</b> Bourbriac, Kerien, Saint-Adrien, Plésidy</li>
+          <li><b>Pays de Callac :</b> Callac, Saint-Servais, Plourac'h, Calanhel</li>
+          <li><b>Et jusqu'à Guingamp et Belle-Isle-en-Terre</b>, dans les Côtes-d'Armor (22)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="boutons">
+      <a class="btn" href="#contact">Nous contacter <span class="fl">→</span></a>
+      <a class="btn contour" href="#metiers">Nos métiers <span class="fl">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="fond" id="metiers">
+  <div class="wrap">
+    <div class="etroit texte" style="margin:0">
+      <h2>Nos métiers</h2>
+      <p>Terrassement, réseaux, assainissement et défrichage : avec notre propre matériel, nous prenons en charge vos travaux dans le centre des Côtes-d'Armor.</p>
+    </div>
+    <ul class="metiers">
+      <li><span class="nom">Terrassement</span><span class="desc">Petits et grands travaux : décapage, déblai et remblai, nivellement, compactage, évacuation des déblais, accès et chemins empierrés.</span><a class="carte-lien" href="#terrassement">En savoir plus →</a><a class="carte-lien" href="#realisations" data-voir="terrassement">Voir les photos →</a></li>
+      <li><span class="nom">Réseaux, VRD et drainage</span><span class="desc">Eaux usées et eaux pluviales, raccordement au tout-à-l'égout, drainage des maisons, eau potable et réseaux secs (tranchées, fourreaux).</span><a class="carte-lien" href="#realisations" data-voir="drainage">Voir les photos →</a></li>
+      <li><span class="nom">Assainissement non collectif</span><span class="desc">Fosse toutes eaux, filtre à sable, micro-station : création et mise aux normes de votre assainissement individuel.</span></li>
+      <li><span class="nom">Défrichage et nettoyage de terrain</span><span class="desc">Débroussaillage, dessouchage, arrachage de haies à la pelle équipée d’un grappin, évacuation des végétaux et remise en état du terrain.</span><a class="carte-lien" href="#realisations" data-voir="defrichage">Voir les photos →</a></li>
+      <li><span class="nom">Aménagement extérieur et paysager</span><span class="desc">Pavage, bordures, ardoise, enrobé, massifs, semis, clôtures et portails, gravier de couleur et moquette de pierre.</span><a class="carte-lien" href="#amenagement">En savoir plus →</a><a class="carte-lien" href="#realisations" data-voir="amenagement">Voir les photos →</a></li>
+      <li><span class="nom">Démolition</span><span class="desc">Démolition de petits bâtiments, déconstruction et évacuation des gravats.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="terrassement">
+  <div class="wrap location">
+    <figure class="location-photo"><img src="photos/deblai-vue-cabine.jpg" alt="Déblai à la pelle vu depuis la cabine, à côté d'une longère" width="1050" height="1400" loading="lazy"></figure>
+    <div class="location-texte texte">
+      <h2>Terrassement</h2>
+      <p>Petits et grands travaux : de la cour d'une maison à la plateforme d'un bâtiment agricole, TPPM prépare votre terrain avec ses propres engins, du décapage jusqu'au compactage.</p>
+      <h3 class="engins-titre">Nos prestations</h3>
+      <ul class="engins">
+        <li><b>Décapage</b><span>Retrait de la terre végétale avant les travaux, mise en stock ou évacuation.</span></li>
+        <li><b>Déblai et remblai</b><span>Mise à niveau du terrain, création de talus et de plateformes.</span></li>
+        <li><b>Nivellement</b><span>Réglage précis du terrain au niveau voulu, jusqu’au nivellement guidé par laser.</span></li>
+        <li><b>Compactage</b><span>Compactage au rouleau des plateformes, cours et chemins.</span></li>
+        <li><b>Évacuation des déblais</b><span>Chargement et évacuation des terres et des gravats.</span></li>
+        <li><b>Et plus encore</b><span>Fouilles, tranchées, empierrement : parlez-nous de votre projet.</span></li>
+      </ul>
+      <h3 class="engins-titre">Pour quels chantiers ?</h3>
+      <ul class="formules" style="margin-top:12px">
+        <li><b>Bâtiments agricoles et industriels</b><span>Plateformes empierrées et compactées, prêtes à recevoir votre bâtiment.</span></li>
+        <li><b>Maisons</b><span>Terrassement de maison avec fouilles, prêt pour le maçon.</span></li>
+        <li><b>Accès et chemins</b><span>Chemins d'accès, cours de ferme et entrées de propriété empierrés.</span></li>
+      </ul>
+      <div class="boutons">
+        <a class="btn" href="#contact">Demander un devis <span class="fl">→</span></a>
+        <a class="btn contour" href="#realisations" data-voir="terrassement">Voir nos chantiers <span class="fl">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fond" id="amenagement">
+  <div class="wrap location inverse">
+    <div class="location-texte texte">
+      <h2>Aménagement extérieur et paysager</h2>
+      <p>Une fois le terrain prêt, TPPM s'occupe aussi des finitions : enrobé, pavage, ardoise, bordures, massifs et clôtures, pour un extérieur propre et soigné, avec la touche bretonne si vous le souhaitez.</p>
+      <h3 class="engins-titre">Nos prestations</h3>
+      <ul class="engins deux">
+        <li><b>Pavage</b><span>Un large choix de pavés pour vos entrées, cours, allées et terrasses.</span></li>
+        <li><b>Bordures</b><span>Bordures béton ou pierre pour délimiter et finir proprement vos surfaces.</span></li>
+        <li><b>Ardoise</b><span>Bordures, murets et dalles en ardoise, la touche bretonne.</span></li>
+        <li><b>Enrobé</b><span>Cours et accès en enrobé, avec motifs en pavés possibles : triskell, hermine, liserés.</span></li>
+        <li><b>Création de massifs</b><span>Massifs plantés et paillés pour habiller vos extérieurs.</span></li>
+        <li><b>Semis</b><span>Préparation du sol et semis de gazon.</span></li>
+        <li><b>Clôtures</b><span>Pose de clôtures pour fermer et délimiter votre terrain.</span></li>
+        <li><b>Pose de portail</b><span>Pose de portails et de leurs piliers.</span></li>
+        <li><b>Gravier de couleur</b><span>Application de matériaux de couleur pour allées et massifs.</span></li>
+        <li><b>Moquette de pierre</b><span>Un revêtement drainant et sans joints pour terrasses et allées.</span></li>
+      </ul>
+      <div class="boutons">
+        <a class="btn" href="#contact">Demander un devis <span class="fl">→</span></a>
+        <a class="btn contour" href="#realisations" data-voir="amenagement">Voir nos chantiers <span class="fl">→</span></a>
+      </div>
+    </div>
+    <figure class="location-photo"><img src="photos/propriete-allee-ardoise.jpg" alt="Allée en dalles d'ardoise sur gravier, bordée de pavés, entre deux surfaces en enrobé" width="1400" height="1050" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="valeurs">
+  <div class="wrap etroit texte valeurs">
+    <h2>Nos engagements</h2>
+    <p>Une entreprise du pays, qui connaît ses terrains et ses clients.</p>
+    <p>Chez TPPM, nous tenons ce que nous annonçons : un devis clair, un délai respecté et un chantier propre à la fin des travaux. Vous avez un seul interlocuteur du premier rendez-vous jusqu'à la réception.</p>
+    <ul class="atouts-accueil">
+      <li><b>Proximité</b><span>Basés à Pont-Melvez, nous sommes vite sur place dans tout le secteur.</span></li>
+      <li><b>Réactivité</b><span>Une petite structure qui répond vite et s'adapte à votre planning.</span></li>
+      <li><b>Travail soigné</b><span>Chaque chantier est suivi de bout en bout, jusqu'aux finitions.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="fond" id="realisations">
+  <div class="wrap">
+    <h2>Nos réalisations</h2>
+    <p class="filtres-intro">Quel ouvrage voulez-vous réaliser chez vous ? Choisissez une catégorie pour voir nos chantiers.</p>
+    <div class="filtres" role="group" aria-label="Filtrer les réalisations par type d'ouvrage">
+      <button type="button" class="filtre actif" data-filtre="tout" aria-pressed="true">Tous les chantiers</button>
+      <button type="button" class="filtre" data-filtre="terrassement" aria-pressed="false">Terrassement</button>
+      <button type="button" class="filtre" data-filtre="amenagement" aria-pressed="false">Aménagement extérieur</button>
+      <button type="button" class="filtre" data-filtre="maison" aria-pressed="false">Terrassement de maison</button>
+      <button type="button" class="filtre" data-filtre="agricole" aria-pressed="false">Bâtiment agricole</button>
+      <button type="button" class="filtre" data-filtre="chemin" aria-pressed="false">Cour et chemin empierrés</button>
+      <button type="button" class="filtre" data-filtre="deblai" aria-pressed="false">Déblai, talus, nivellement</button>
+      <button type="button" class="filtre" data-filtre="enrobe" aria-pressed="false">Enrobé</button>
+      <button type="button" class="filtre" data-filtre="pavage" aria-pressed="false">Pavage et terrasse</button>
+      <button type="button" class="filtre" data-filtre="defrichage" aria-pressed="false">Défrichage</button>
+      <button type="button" class="filtre" data-filtre="drainage" aria-pressed="false">Drainage</button>
+      <button type="button" class="filtre" data-filtre="ardoise" aria-pressed="false">Ardoise et bordures</button>
+    </div>
+    <p class="filtres-vide" id="filtres-vide" hidden>Pas encore de photos pour cette catégorie : appelez-nous au 06 83 94 95 77.</p>
+    <article class="real-g" id="real-maisons" data-cat="terrassement maison">
+      <div class="real-texte">
+        <span class="real-cat">Terrassement</span>
+        <h3>Terrassement de maisons avec fouilles</h3>
+        <p>Décapage du terrain, déblai, réglage de la plateforme puis ouverture des fouilles : le terrain est prêt pour le maçon.</p>
+        <dl><dt>Travaux</dt><dd>Décapage, déblai, plateforme, fouilles</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/maison-fouilles-vue-ensemble.jpg" alt="Plateforme de maison et fouilles ouvertes, avec le fourgon TPPM" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/maison-fouilles-hitachi.jpg" alt="Fouilles d'une maison et pelle Hitachi" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/maison-plateforme-fouilles.jpg" alt="Plateforme réglée et fouilles en périphérie" width="1400" height="1050" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-agricole" data-cat="terrassement agricole">
+      <div class="real-texte">
+        <span class="real-cat">Bâtiments agricoles</span>
+        <h3>Plateformes pour bâtiments agricoles</h3>
+        <p>Pour les exploitations, nous réalisons les plateformes, les fouilles le long des bâtiments et les chemins de circulation, empierrés et compactés au rouleau.</p>
+        <dl><dt>Travaux</dt><dd>Plateforme, fouilles, empierrement, compactage</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/agricole-plateforme-empierree.jpg" alt="Plateforme empierrée dans une exploitation agricole" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/agricole-chemin-compactage.jpg" alt="Chemin empierré compacté au rouleau le long d'un bâtiment d'élevage" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/agricole-fouilles-batiment.jpg" alt="Fouilles le long d'un bâtiment agricole" width="1400" height="1050" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-acces" data-cat="terrassement chemin">
+      <div class="real-texte">
+        <span class="real-cat">Accès et chemins</span>
+        <h3>Cours, accès et chemins empierrés</h3>
+        <p>Création ou remise en état de cours et de chemins : terrassement, empierrement, réglage et compactage pour un accès propre et durable.</p>
+        <dl><dt>Travaux</dt><dd>Terrassement, empierrement, nivellement, compactage</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/acces-cour-empierree.jpg" alt="Cour empierrée entre deux bâtiments en pierre" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/acces-chemin-empierre.jpg" alt="Chemin d'accès empierré et talus taillé" width="1400" height="1050" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-deblai" data-cat="terrassement deblai">
+      <div class="real-texte">
+        <span class="real-cat">Déblai et nivellement</span>
+        <h3>Déblai, talus et nivellement</h3>
+        <p>Déblais le long des maisons et des longères, talus taillés proprement, décapage de grandes surfaces, nivellement et remise en place de la terre végétale.</p>
+        <dl><dt>Travaux</dt><dd>Décapage, déblai, talus, nivellement, évacuation</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/deblai-talus-longere.jpg" alt="Talus taillé le long d'une longère" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/deblai-pied-de-maison.jpg" alt="Déblai au pied d'une maison en pierre" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/deblai-talus-brouillard.jpg" alt="Talus et déblai à la pelle" width="1400" height="1050" loading="lazy"></figure>
+        <figure><img src="photos/nivellement-terre-vegetale.jpg" alt="Terre végétale nivelée autour d'une maison neuve" width="1400" height="1050" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-laser" data-cat="terrassement deblai">
+      <div class="real-texte">
+        <span class="real-cat">Terrassement</span>
+        <h3>Nivellement au laser d’une grande plateforme</h3>
+        <p>Grande surface décompactée puis réglée à la niveleuse guidée par laser : un sol parfaitement plan et régulier, prêt à l’usage.</p>
+        <dl><dt>Travaux</dt><dd>Décompactage, nivellement au laser, réglage</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/nivellement-laser-termine.jpg" alt="Grande plateforme nivelée au laser, bordée d’une clôture en bois" loading="lazy"></figure>
+        <figure><img src="photos/nivellement-laser-bobcat.jpg" alt="Chargeuse Bobcat équipée d’une niveleuse guidée par laser" loading="lazy"></figure>
+        <figure><img src="photos/nivellement-laser-bobcat-avant.jpg" alt="Décompactage du sol à la chargeuse avant nivellement" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-defrichage" data-cat="terrassement defrichage">
+      <div class="real-texte">
+        <span class="real-cat">Défrichage</span>
+        <h3>Défrichage et nettoyage de terrain</h3>
+        <p>Arrachage des haies, arbustes et souches à la pelle équipée d’un grappin, puis chargement et évacuation des végétaux : le terrain est libéré et prêt pour la suite.</p>
+        <dl><dt>Travaux</dt><dd>Défrichage, arrachage, dessouchage, évacuation</dd></dl>
+      </div>
+      <div class="galerie portrait">
+        <figure><img src="photos/defrichage-grappin-jardin.jpg" alt="Défrichage d’un jardin à la pelle équipée d’un grappin" loading="lazy"></figure>
+        <figure><img src="photos/defrichage-grappin-evacuation.jpg" alt="Chargement des végétaux dans la benne pour évacuation" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-drainage" data-cat="terrassement drainage">
+      <div class="real-texte">
+        <span class="real-cat">Drainage</span>
+        <h3>Drainage au pied d’une maison en pierre</h3>
+        <p>Terrassement le long des murs d’une maison, jusque dans la roche au brise-roche hydraulique, pour mettre en place un drainage et protéger les murs de l’humidité.</p>
+        <dl><dt>Travaux</dt><dd>Terrassement, brise-roche, drainage, membrane de protection</dd></dl>
+      </div>
+      <div class="galerie portrait">
+        <figure><img src="photos/drainage-brise-roche.jpg" alt="Brise-roche hydraulique dans le schiste au pied d’une maison" loading="lazy"></figure>
+        <figure><img src="photos/drainage-pelle-case-maison.jpg" alt="Pelle Case dégageant le pied d’un mur de maison" loading="lazy"></figure>
+        <figure><img src="photos/drainage-tranchee-membrane.jpg" alt="Tranchée de drainage le long d’un mur en pierre, membrane de protection en place" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-enrobe" data-cat="amenagement enrobe ardoise">
+      <div class="real-texte">
+        <span class="real-cat">Aménagement extérieur</span>
+        <h3>Enrobé et motifs en pavés</h3>
+        <p>Cours en enrobé avec des motifs bretons dessinés en pavés : triskell, hermine ou liserés, pour un rendu net et personnalisé.</p>
+        <dl><dt>Travaux</dt><dd>Enrobé, pavés, bordures, ardoise</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/enrobe-triskell.jpg" alt="Cour en enrobé avec un triskell en pavés" loading="lazy"></figure>
+        <figure><img src="photos/enrobe-hermine.jpg" alt="Hermine bretonne en pavés au centre d’une cour en enrobé" loading="lazy"></figure>
+        <figure><img src="photos/enrobe-muret-ardoise.jpg" alt="Enrobé et muret en ardoise" loading="lazy"></figure>
+        <figure><img src="photos/enrobe-cour-longere.jpg" alt="Cour en enrobé avec liserés en pavés devant une longère" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-propriete" data-cat="amenagement enrobe pavage">
+      <div class="real-texte">
+        <span class="real-cat">Aménagement extérieur</span>
+        <h3>Aménagement complet d’une propriété</h3>
+        <p>Cour en enrobé dessinée de liserés en pavés, allée en dalles d’ardoise sur gravier et pavage autour de la maison.</p>
+        <dl><dt>Travaux</dt><dd>Enrobé, liserés en pavés, ardoise, gravier, pavage</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/propriete-vue-drone.jpg" alt="Vue aérienne de la propriété aménagée" loading="lazy"></figure>
+        <figure><img src="photos/propriete-enrobe-liseres.jpg" alt="Enrobé avec liserés en pavés et pavage devant la maison" loading="lazy"></figure>
+        <figure><img src="photos/propriete-allee-ardoise.jpg" alt="Allée en dalles d’ardoise sur gravier bordée de pavés" loading="lazy"></figure>
+        <figure><img src="photos/pavage-maison-neuve.jpg" alt="Pavage autour d’une maison neuve" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-pavage" data-cat="amenagement pavage">
+      <div class="real-texte">
+        <span class="real-cat">Pavage et terrasses</span>
+        <h3>Pavage et terrasses</h3>
+        <p>Entrées pavées, terrasses en dalles sur plots, gravier et bordures : des surfaces propres et durables autour de la maison.</p>
+        <dl><dt>Travaux</dt><dd>Pavage, dalles sur plots, gravier, bordures</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/pavage-entree-pierre.jpg" alt="Entrée pavée devant une maison en pierre" loading="lazy"></figure>
+        <figure><img src="photos/terrasse-dalles-plots.jpg" alt="Terrasse et allée en grandes dalles sur plots" loading="lazy"></figure>
+        <figure><img src="photos/gravier-marches-grange.jpg" alt="Gravier, bordures et marches le long d’une grange" loading="lazy"></figure>
+      </div>
+    </article>
+    <article class="real-g" id="real-ardoise" data-cat="amenagement ardoise">
+      <div class="real-texte">
+        <span class="real-cat">Ardoise et bordures</span>
+        <h3>Bordures et murets en ardoise</h3>
+        <p>Pose de grandes ardoises plantées pour retenir les talus et délimiter les cours, la touche bretonne de nos aménagements.</p>
+        <dl><dt>Travaux</dt><dd>Ardoise, bordures, terrassement</dd></dl>
+      </div>
+      <div class="galerie">
+        <figure><img src="photos/pose-ardoise-talus.jpg" alt="Pose d’ardoises plantées pour retenir un talus" loading="lazy"></figure>
+        <figure><img src="photos/bordure-ardoise-portail.jpg" alt="Bordure en ardoise le long d’une entrée avec portail" loading="lazy"></figure>
+      </div>
+    </article>
+    <a class="lien-suite" href="#contact">Un projet similaire ? Contactez-nous →</a>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Un projet ?</h2>
+    <p>Terrassement, réseaux, assainissement ou aménagement : appelez-nous ou écrivez-nous, nous nous déplaçons sur votre terrain pour établir un devis.</p>
+    <ul class="coord">
+      <li><b>Téléphone</b><span class="num-ligne"><a class="num-tel" href="tel:+33683949577">06 83 94 95 77</a><button type="button" class="copier" data-copie="06 83 94 95 77" aria-label="Copier le numéro 06 83 94 95 77">Copier</button></span></li>
+      <li><b>E-mail</b><span class="num-ligne"><a class="num-tel" href="mailto:tppm22@outlook.fr">tppm22@outlook.fr</a><button type="button" class="copier" data-copie="tppm22@outlook.fr" aria-label="Copier l'adresse tppm22@outlook.fr">Copier</button></span></li>
+      <li><b>Adresse</b><span>La Commanderie, 22390 Pont-Melvez</span></li>
+      <li><b>Gérant</b><span>Ronan Pierre</span></li>
+    </ul>
+    <div class="boutons">
+      <a class="btn" href="tel:+33683949577">Appeler le 06 83 94 95 77 <span class="fl">→</span></a>
+      <a class="btn" href="mailto:tppm22@outlook.fr">Écrire à tppm22@outlook.fr <span class="fl">→</span></a>
+      <a class="btn contour" href="https://www.facebook.com/people/Travaux-Publics-Pont-Melveziens/100086822614761/">Nos chantiers sur Facebook <span class="fl">→</span></a>
+    </div>
+  </div>
+</section>
+<a class="haut" href="#haut">↑ Retour en haut</a>
+</main>
+
+<footer id="pied">
+  <div class="bandes" aria-hidden="true"></div>
+  <div style="height:48px"></div>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#haut"><img src="logo-tppm-transparent.png" alt="TPPM Travaux Publics Pont-Melveziens" width="400" height="282" loading="lazy"></a>
+      <div class="adresse">
+        <span>TPPM SARL</span>
+        <span>Gérant : Ronan Pierre</span>
+        <span>La Commanderie</span>
+        <span>22390 Pont-Melvez</span>
+        <span>Tél. : <a href="tel:+33683949577">06 83 94 95 77</a></span>
+        <span><a href="mailto:tppm22@outlook.fr">tppm22@outlook.fr</a></span>
+        <span><a href="https://www.facebook.com/people/Travaux-Publics-Pont-Melveziens/100086822614761/">Page Facebook</a></span>
+      </div>
+    </div>
+    <div>
+      <h3>Nos métiers</h3>
+      <ul>
+        <li><a href="#realisations" data-voir="terrassement">Terrassement</a></li>
+        <li><a href="#realisations" data-voir="drainage">Réseaux, VRD et drainage</a></li>
+        <li><a href="#metiers">Assainissement non collectif</a></li>
+        <li><a href="#realisations" data-voir="defrichage">Défrichage et nettoyage</a></li>
+        <li><a href="#realisations" data-voir="amenagement">Aménagement extérieur</a></li>
+        <li><a href="#metiers">Démolition</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>TPPM</h3>
+      <ul>
+        <li><a href="#contenu">Présentation</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal-bloc" id="mentions">
+    <span><b>Mentions légales</b> · Travaux Publics Pont-Melveziens (TPPM), SARL au capital de 1 000 € · Siège : La Commanderie, 22390 Pont-Melvez · SIRET 919 638 056 00011 · TVA FR22919638056</span>
+    <span>Directeur de la publication : Ronan Pierre · Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (GitHub Pages)</span>
+    <span>© 2026 TPPM Travaux Publics</span>
+  </div>
+</footer>
+
+<div class="visio" id="visio" hidden role="dialog" aria-modal="true" aria-label="Photo en grand">
+  <img alt="">
+  <p></p>
+  <button type="button" class="v-fermer" aria-label="Fermer">×</button>
+  <button type="button" class="v-prec" aria-label="Photo précédente">‹</button>
+  <button type="button" class="v-suiv" aria-label="Photo suivante">›</button>
+</div>
+<script src="site.js"></script>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.filtre'), arts=document.querySelectorAll('.real-g[data-cat]'), vide=document.getElementById('filtres-vide');
+  function filtrer(f){
+    var n=0;
+    btns.forEach(function(b){var on=b.getAttribute('data-filtre')===f;b.classList.toggle('actif',on);b.setAttribute('aria-pressed',on?'true':'false');});
+    arts.forEach(function(a){var ok=f==='tout'||a.getAttribute('data-cat').split(' ').indexOf(f)>-1;a.hidden=!ok;a.classList.remove('apparait');if(ok){n++;void a.offsetWidth;a.classList.add('apparait');}});
+    if(vide) vide.hidden=n>0;
+  }
+  var entete=document.querySelector('header'), barre=document.querySelector('.filtres'), intro=document.querySelector('.filtres-intro');
+  function hauteur(){ if(entete) document.documentElement.style.setProperty('--haut-entete', entete.offsetHeight+'px'); }
+  hauteur(); window.addEventListener('resize',hauteur);
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    filtrer(b.getAttribute('data-filtre'));
+    var h=entete?entete.offsetHeight:0, haut=intro.getBoundingClientRect().bottom+window.scrollY-h;
+    if(window.scrollY>haut) window.scrollTo({top:haut,behavior:'smooth'});
+    if(barre.scrollWidth>barre.clientWidth) barre.scrollLeft=b.offsetLeft-barre.offsetLeft-(barre.clientWidth-b.offsetWidth)/2;
+  });});
+  function voirCible(){var h=location.hash.slice(1);if(!h)return;var el=document.getElementById(h);if(el&&el.hidden){filtrer('tout');el.scrollIntoView();}}
+  window.addEventListener('hashchange',voirCible);
+  document.querySelectorAll('a[href^="#real-"]').forEach(function(a){a.addEventListener('click',function(){var el=document.getElementById(a.getAttribute('href').slice(1));if(el&&el.hidden)filtrer('tout');});});
+})();
+</script>
+
+<script>
+(function(){
+  var entete=document.querySelector('header'), nav=document.getElementById('nav'), burger=document.getElementById('burger');
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]'); if(!a) return;
+    var id=a.getAttribute('href').slice(1), cible=id?document.getElementById(id):null; if(!cible) return;
+    e.preventDefault();
+    if(nav&&nav.classList.contains('ouvert')){ nav.classList.remove('ouvert'); if(burger) burger.setAttribute('aria-expanded','false'); }
+    if(cible.hidden){ var t=document.querySelector('.filtre[data-filtre="tout"]'); if(t) t.click(); }
+    var voir=a.getAttribute('data-voir');
+    if(voir){ var fb=document.querySelector('.filtre[data-filtre="'+voir+'"]'); if(fb) fb.click(); var premier=document.querySelector('.real-g[data-cat]:not([hidden])'); if(premier){ cible=premier; } }
+    a.blur();
+    requestAnimationFrame(function(){
+      var h=entete?entete.offsetHeight:0, barre=document.querySelector('.filtres');
+      if(barre && cible.closest && cible.closest('#realisations') && cible.id!=='realisations') h+=barre.offsetHeight+12;
+      var y=id==='haut'?0:cible.getBoundingClientRect().top+window.scrollY-h-8;
+      window.scrollTo({top:Math.max(0,y),behavior:'smooth'});
+      document.documentElement.style.setProperty('--haut-entete',(entete?entete.offsetHeight:0)+'px');
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var ban=document.getElementById('banniere'), h=document.querySelector('header');
+  if(!ban||!h) return;
+  function maj(){ h.classList.toggle('colle', window.scrollY > ban.offsetHeight - 10); }
+  window.addEventListener('scroll',maj,{passive:true}); maj();
+})();
+</script>
+<script>
+(function(){
+  var lis=document.querySelectorAll('.menu > li');
+  function fermer(sauf){ lis.forEach(function(li){ if(li!==sauf){ li.classList.remove('ouvert'); var b=li.querySelector('button'); if(b) b.setAttribute('aria-expanded','false'); } }); }
+  lis.forEach(function(li){ var b=li.querySelector(':scope > button'); if(!b) return;
+    b.setAttribute('aria-expanded','false');
+    b.addEventListener('click',function(e){ e.stopPropagation(); var o=!li.classList.contains('ouvert'); fermer(li); li.classList.toggle('ouvert',o); b.setAttribute('aria-expanded',o?'true':'false'); });
+  });
+  document.addEventListener('click',function(e){ if(!e.target.closest('.menu > li.ouvert .sous')) fermer(); else setTimeout(fermer,0); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') fermer(); });
+  window.addEventListener('scroll',function(){ fermer(); },{passive:true});
+})();
+</script>
+<script>
+(function(){
+  var v=document.getElementById('visio'), im=v.querySelector('img'), leg=v.querySelector('p'), liste=[], i=0, retour=null;
+  function montrer(){ var src=liste[i]; im.src=src.getAttribute('src'); im.alt=src.alt; leg.textContent=src.alt; var n=document.createElement('span'); n.textContent=(i+1)+' / '+liste.length; leg.appendChild(n); v.querySelector('.v-prec').hidden=v.querySelector('.v-suiv').hidden=liste.length<2; }
+  function ouvrir(img){ var groupe=img.closest('.galerie'); liste=groupe?[].slice.call(groupe.querySelectorAll('img')):[img]; i=liste.indexOf(img); retour=img.closest('figure'); montrer(); v.hidden=false; document.body.style.overflow='hidden'; v.querySelector('.v-fermer').focus(); }
+  function fermer(){ v.hidden=true; document.body.style.overflow=''; im.removeAttribute('src'); if(retour) retour.focus(); }
+  function aller(d){ i=(i+d+liste.length)%liste.length; montrer(); }
+  document.querySelectorAll('.galerie figure, .location-photo').forEach(function(f){
+    f.tabIndex=0; f.setAttribute('role','button'); var img=f.querySelector('img'); if(!img) return; f.setAttribute('aria-label','Agrandir : '+img.alt);
+    f.addEventListener('click',function(){ ouvrir(img); });
+    f.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); ouvrir(img); } });
+  });
+  v.querySelector('.v-fermer').addEventListener('click',fermer);
+  v.querySelector('.v-prec').addEventListener('click',function(e){ e.stopPropagation(); aller(-1); });
+  v.querySelector('.v-suiv').addEventListener('click',function(e){ e.stopPropagation(); aller(1); });
+  v.addEventListener('click',function(e){ if(e.target===v) fermer(); });
+  document.addEventListener('keydown',function(e){ if(v.hidden) return; if(e.key==='Escape') fermer(); if(e.key==='ArrowLeft') aller(-1); if(e.key==='ArrowRight') aller(1); });
+  var x0=null; v.addEventListener('touchstart',function(e){ x0=e.touches[0].clientX; },{passive:true});
+  v.addEventListener('touchend',function(e){ if(x0===null) return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) aller(dx<0?1:-1); x0=null; });
+})();
+</script>
+</body>
+</html>
